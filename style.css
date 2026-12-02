@@ -1,0 +1,5 @@
+body { font-family: var(--vscode-font-family); color: var(--vscode-foreground); background: var(--vscode-editor-background); padding: 20px; max-width: 1000px; margin: auto; }
+h1 { font-size: 26px; } .controls,.stats { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin:12px 0; }
+input,select { color:var(--vscode-input-foreground); background:var(--vscode-input-background); border:1px solid var(--vscode-input-border, #777); padding:8px; }
+#array { flex:1; min-width:120px; } button { background:var(--vscode-button-background); color:var(--vscode-button-foreground); border:0; padding:8px 14px; cursor:pointer; } button:disabled { opacity:.45; cursor:default; }
+canvas { width:100%; height:auto; background:var(--vscode-editor-background); border:1px solid var(--vscode-panel-border,#777); } #error { color:var(--vscode-errorForeground); } .stats span { padding:8px 0; margin-right:12px; } #speed { width: 160px; }

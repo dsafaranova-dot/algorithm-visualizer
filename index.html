@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src {{CSP}}; script-src 'nonce-{{NONCE}}';">
+<link rel="stylesheet" href="{{CSS}}"><title>Algorithm Visualizer</title></head><body>
+<h1>Algorithm Visualizer</h1>
+<label for="array">Array (1–50 integers, −999 to 999)</label>
+<div class="controls"><input id="array" value="{{INITIAL}}"><button id="random">Random</button></div>
+<div class="controls"><label for="algorithm">Algorithm</label><select id="algorithm"><option value="bubble">Bubble Sort</option><option value="insertion">Insertion Sort</option><option value="merge">Merge Sort</option><option value="quick">Quick Sort</option></select></div>
+<p id="complexity"></p><p id="error" role="alert"></p>
+<canvas id="chart" width="900" height="350" aria-label="Array visualization"></canvas>
+<p>Blue: normal · Red: comparison · Orange: write · Green: sorted</p>
+<div class="stats"><span>Comparisons: <b id="comparisons">0</b></span><span>Writes: <b id="writes">0</b></span><span>Step: <b id="step">0</b></span></div>
+<div class="controls"><button id="play">Play</button><button id="pause">Pause</button><button id="prev">Previous</button><button id="next">Next</button><button id="reset">Reset</button></div>
+<label for="speed">Speed</label><input id="speed" type="range" min="1" max="10" value="5">
+<p id="status" aria-live="polite"></p>
+<script nonce="{{NONCE}}" src="{{ALGORITHMS}}"></script><script nonce="{{NONCE}}" src="{{UI}}"></script></body></html>
